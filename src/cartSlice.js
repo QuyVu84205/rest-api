@@ -41,7 +41,6 @@ const cartSlice = createSlice({
 export const actions = cartSlice.actions;
 export default cartSlice.reducer;
 
-// selectors
 export const selectItems = (state) => state.cart.items;
 export const selectCount = createSelector([selectItems], (items) =>
   items.reduce((s, it) => s + it.qty, 0)
